@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://park-juhwan.github.io/beetlelarvae-web/sitemap.xml
